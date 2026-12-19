@@ -398,12 +398,13 @@ body {
 footer {
   max-width: var(--max-width);
   margin: auto;
-  padding: 2rem;
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0 2rem;
   text-align: center;
 }
 
 footer p {
+  padding: 2rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
   font-size: 0.85rem;
   color: var(--text-tertiary);
 }
@@ -478,5 +479,9 @@ footer p {
 
   .gallery__grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  footer {
+    padding: 0 1.5rem;
   }
 }
